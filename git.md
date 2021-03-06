@@ -41,7 +41,7 @@ $ git add .
 ### 3. 在本機端(自己的電腦) 做版本控制的紀錄
 ##### 一定要先 git add 之後才可以打 git commit 指令
 ```
-$ git commit "<要備註的訊息>"
+$ git commit -m "<要備註的訊息>"
 ```
 
 ### 4. 上傳至遠端 (Github)
